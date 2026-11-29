@@ -8,7 +8,7 @@
     "children": 0,
     "nonStop": false
   },
-  "scrapedAt": "2026-11-29T08:04:47.627Z",
+  "scrapedAt": "2026-11-29T17:16:02.986Z",
   "flights": [
     {
       "airline": "Pegasus",
@@ -43,11 +43,11 @@
       "isDirect": true
     },
     {
-      "airline": "Pegasus",
-      "departureTime": "08:35",
-      "arrivalTime": "09:35",
-      "duration": "",
-      "price": "1.474,03 TL",
+      "airline": "AJet",
+      "departureTime": "00:05",
+      "arrivalTime": "01:10",
+      "duration": "1s 5dk",
+      "price": "1.466,18 TL",
       "isDirect": true
     }
   ]
