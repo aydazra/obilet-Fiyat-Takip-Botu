@@ -8,22 +8,30 @@
     "children": 0,
     "nonStop": false
   },
-  "scrapedAt": "2026-12-04T06:31:07.311Z",
+  "scrapedAt": "2026-12-04T15:29:22.311Z",
   "flights": [
-    {
-      "airline": "Pegasus",
-      "departureTime": "13:25",
-      "arrivalTime": "14:25",
-      "duration": "",
-      "price": "1.457,99 TL",
-      "isDirect": true
-    },
     {
       "airline": "Pegasus",
       "departureTime": "14:50",
       "arrivalTime": "15:50",
       "duration": "",
-      "price": "1.457,99 TL",
+      "price": "1.456,99 TL",
+      "isDirect": true
+    },
+    {
+      "airline": "Pegasus",
+      "departureTime": "23:30",
+      "arrivalTime": "00:30",
+      "duration": "",
+      "price": "1.456,99 TL",
+      "isDirect": true
+    },
+    {
+      "airline": "Pegasus",
+      "departureTime": "13:25",
+      "arrivalTime": "14:25",
+      "duration": "",
+      "price": "1.461,64 TL",
       "isDirect": true
     },
     {
@@ -31,7 +39,7 @@
       "departureTime": "17:00",
       "arrivalTime": "18:00",
       "duration": "",
-      "price": "1.457,99 TL",
+      "price": "1.461,64 TL",
       "isDirect": true
     },
     {
@@ -39,15 +47,7 @@
       "departureTime": "17:45",
       "arrivalTime": "18:45",
       "duration": "",
-      "price": "1.457,99 TL",
-      "isDirect": true
-    },
-    {
-      "airline": "AJet",
-      "departureTime": "05:45",
-      "arrivalTime": "06:50",
-      "duration": "1s 5dk",
-      "price": "1.475,05 TL",
+      "price": "1.461,64 TL",
       "isDirect": true
     }
   ]
