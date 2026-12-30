@@ -8,20 +8,12 @@
     "children": 0,
     "nonStop": false
   },
-  "scrapedAt": "2026-12-29T18:23:55.509Z",
+  "scrapedAt": "2026-12-30T00:00:09.839Z",
   "flights": [
     {
       "airline": "Pegasus",
       "departureTime": "06:50",
       "arrivalTime": "07:50",
-      "duration": "",
-      "price": "1.461,70 TL",
-      "isDirect": true
-    },
-    {
-      "airline": "Pegasus",
-      "departureTime": "08:35",
-      "arrivalTime": "09:35",
       "duration": "",
       "price": "1.461,70 TL",
       "isDirect": true
@@ -46,6 +38,14 @@
       "airline": "Pegasus",
       "departureTime": "21:30",
       "arrivalTime": "22:30",
+      "duration": "",
+      "price": "1.465,65 TL",
+      "isDirect": true
+    },
+    {
+      "airline": "Pegasus",
+      "departureTime": "23:50",
+      "arrivalTime": "00:50",
       "duration": "",
       "price": "1.465,65 TL",
       "isDirect": true
