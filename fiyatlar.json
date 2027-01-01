@@ -3,21 +3,13 @@
     "tripType": "one-way",
     "origin": "Istanbul",
     "destination": "Ankara",
-    "departureDate": "03.01.2027",
+    "departureDate": "04.01.2027",
     "adults": 1,
     "children": 0,
     "nonStop": false
   },
-  "scrapedAt": "2026-12-31T22:23:42.006Z",
+  "scrapedAt": "2027-01-01T03:23:25.089Z",
   "flights": [
-    {
-      "airline": "Pegasus",
-      "departureTime": "01:30",
-      "arrivalTime": "02:30",
-      "duration": "",
-      "price": "1.460,28 TL",
-      "isDirect": true
-    },
     {
       "airline": "Pegasus",
       "departureTime": "05:30",
@@ -27,27 +19,35 @@
       "isDirect": true
     },
     {
-      "airline": "AJet",
-      "departureTime": "05:45",
-      "arrivalTime": "06:50",
-      "duration": "1s 5dk",
-      "price": "1.466,18 TL",
+      "airline": "Pegasus",
+      "departureTime": "19:25",
+      "arrivalTime": "20:25",
+      "duration": "",
+      "price": "1.460,28 TL",
       "isDirect": true
     },
     {
       "airline": "Pegasus",
-      "departureTime": "06:50",
-      "arrivalTime": "07:50",
+      "departureTime": "17:45",
+      "arrivalTime": "18:45",
       "duration": "",
-      "price": "1.522,04 TL",
+      "price": "1.464,93 TL",
       "isDirect": true
     },
     {
-      "airline": "THY",
-      "departureTime": "02:00",
-      "arrivalTime": "03:10",
-      "duration": "1s 10dk",
-      "price": "2.624,68 TL",
+      "airline": "AJet",
+      "departureTime": "18:10",
+      "arrivalTime": "19:15",
+      "duration": "1s 5dk",
+      "price": "1.480,80 TL",
+      "isDirect": true
+    },
+    {
+      "airline": "Pegasus",
+      "departureTime": "14:50",
+      "arrivalTime": "15:50",
+      "duration": "",
+      "price": "1.626,36 TL",
       "isDirect": true
     }
   ]
